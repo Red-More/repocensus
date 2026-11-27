@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T21:16:34.719Z",
+  "generated_at": "2026-11-27T08:17:48.824Z",
   "repos": [
     {
       "full_name": "vuejs/core",
@@ -10,8 +10,8 @@
       "html_url": "https://github.com/vuejs/core",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6128107?v=4",
       "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
-      "stars": 55152,
-      "pushed_at": "2026-11-26T13:17:26Z",
+      "stars": 55175,
+      "pushed_at": "2026-11-27T07:58:50Z",
       "releases": [
         {
           "tag_name": "v3.6.0-rc.16",
@@ -534,8 +534,8 @@
       "html_url": "https://github.com/langgenius/dify",
       "owner_avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 161956,
-      "pushed_at": "2026-11-26T15:15:47Z",
+      "stars": 161986,
+      "pushed_at": "2026-11-27T08:17:28Z",
       "releases": [
         {
           "tag_name": "1.20.0",
@@ -1058,7 +1058,7 @@
       "html_url": "https://github.com/microsoft/TypeScript",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-      "stars": 111917,
+      "stars": 111922,
       "pushed_at": "2026-11-26T21:13:15Z",
       "releases": [
         {
